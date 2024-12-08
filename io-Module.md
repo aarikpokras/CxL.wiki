@@ -37,3 +37,7 @@ void print(std::string s)
 ```
 ### `printi`
 For use with `num`s.
+```cpp
+template <typename T>
+void printi(num<T> i)
+```
