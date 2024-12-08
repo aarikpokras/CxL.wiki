@@ -25,3 +25,6 @@ No methods exist for `num` objects, but a `length` method is coming soon.
 #### Operators
 `strarr` objects have no operators and are not meant to be compared.
 #### Methods
+|Method|Purpose|Usage|
+|--|--|--|
+|`join(std::string delim)`|Make the `strarr` into a string so that it can be used by `print()`. `delim` is what goes in between the joined elements of the array.|`arr1.join(" ")`|
