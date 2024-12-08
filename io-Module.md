@@ -1,19 +1,27 @@
 ## Data types
 See [data types](https://github.com/aarikpokras/CxL/wiki/Data#data-types).
 
-## Operators
 ### `str`
+#### Operators
 |Operator|Purpose|Usage|
 |--|--|--|
 |`+`|Concatenate two `str` objects|`str1 + str2` or `str1 + "other string"`|
 |`==`|Compare two `str` objects|`if (str1 == str2)` or `if (str1 == "some other stuff")`|
+#### Methods
+|Method|Purpose|Usage|
+|--|--|--|
+|`size()`|Get the length of the `str`|`str1.size()`|
 
 ### `num`
+#### Operators
 |Operator|Purpose|Usage|
 |--|--|--|
 |`+`|Add two `num` objects|`num1 + num2` or `num1 + num(4)`|
 |`==`|Compare two `num` objects|`if (num1 == num2)` or `if (num1 == num(2))`|
+#### Methods
+No methods exist for `num` objects, but a `length` method is coming soon.
 
 ### `strarr`
+#### Operators
 `strarr` objects have no operators and are not meant to be compared.
-<!--"See join function for more"-->
+#### Methods
