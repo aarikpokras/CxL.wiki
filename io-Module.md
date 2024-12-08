@@ -28,3 +28,12 @@ No methods exist for `num` objects, but a `length` method is coming soon.
 |Method|Purpose|Usage|
 |--|--|--|
 |`join(std::string delim)`|Make the `strarr` into a string so that it can be used by `print()`. `delim` is what goes in between the joined elements of the array.|`arr1.join(" ")`|
+
+## Functions
+### `print`
+For use with `std::string`s (i.e. joined `strarr`s)
+```cpp
+void print(std::string s)
+```
+### `printi`
+For use with `num`s.
