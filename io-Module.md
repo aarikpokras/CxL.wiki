@@ -41,3 +41,4 @@ For use with `num`s.
 template <typename T>
 void printi(num<T> i)
 ```
+### `prints`
