@@ -26,3 +26,6 @@ Both of these can be used, and they will retain full functionality.
 
 ### `str`
 String literals and other `str`s can be put into `str` variables.
+
+### `num`
+Integers, floats, doubles and other `num`s can be put into `num` variables.
