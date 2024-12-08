@@ -13,3 +13,7 @@ See [data types](https://github.com/aarikpokras/CxL/wiki/Data#data-types).
 |--|--|--|
 |`+`|Add two `num` objects|`num1 + num2` or `num1 + num(4)`|
 |`==`|Compare two `num` objects|`if (num1 == num2)` or `if (num1 == num(2))`|
+
+### `strarr`
+`strarr` objects have no operators and are not meant to be compared.
+<!--"See join function for more"-->
