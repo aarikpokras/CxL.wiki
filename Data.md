@@ -9,16 +9,20 @@
 ## Using data
 > [!Important]
 > For each of these, `item` will be used as the variable name. You can (and should) replace this with your desired variable name in your program.
-### `str`
-To create a `str`, the following options can be used:
+
+### To create a variable of any data type, you can use:
+
 #### Copy Initialization (recommended)
 ```cpp
-str item = "yourvalue";
+type item = value;
 ```
 
 #### Direct Initialization
 ```cpp
-str item("yourvalue");
+type item(value);
 ```
 
 Both of these can be used, and they will retain full functionality.
+
+### `str`
+String literals and other `str`s can be put into `str` variables.
