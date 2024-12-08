@@ -42,3 +42,13 @@ template <typename T>
 void printi(num<T> i)
 ```
 ### `prints`
+For use with `str`s.
+```cpp
+void prints(str s)
+```
+
+### `chomp`
+Removes the last character of the passed `str` object.
+```cpp
+str chomp(str what)
+```
