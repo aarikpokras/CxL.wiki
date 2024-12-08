@@ -25,7 +25,13 @@ type item(value);
 Both of these can be used, and they will retain full functionality.
 
 ### `str`
+A string of characters.\
 String literals and other `str`s can be put into `str` variables.
 
 ### `num`
+A number.\
 Integers, floats, doubles and other `num`s can be put into `num` variables.
+
+### `strarr`
+An array of strings.\
+`str` objects can be put into `strarr`s.
