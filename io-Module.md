@@ -6,6 +6,7 @@ See [data types](https://github.com/aarikpokras/CxL/wiki/Data#data-types).
 |Operator|Purpose|Usage|
 |--|--|--|
 |`+`|Concatenate two `str` objects|`str1 + str2` or `str1 + "other string"`|
+|`+=`|Add one string onto another|`str1 += str2` or `str1 += " other string"`|
 |`==`|Compare two `str` objects|`if (str1 == str2)` or `if (str1 == "some other stuff")`|
 #### Methods
 |Method|Purpose|Usage|
@@ -16,8 +17,11 @@ See [data types](https://github.com/aarikpokras/CxL/wiki/Data#data-types).
 #### Operators
 |Operator|Purpose|Usage|
 |--|--|--|
-|`+`|Add two `num` objects|`num1 + num2` or `num1 + num(4)`|
-|`==`|Compare two `num` objects|`if (num1 == num2)` or `if (num1 == num(2))`|
+|`+`|Add two `num` objects|`num1 + num2` or `num1 + 4`|
+|`-`|Subtract two `num` objects|`num1 - num2` or `num1 - 8`|
+|`+=`|Add the value of one `num` object onto another|`num1 += num2` or `num1 += 4`|
+|`-=`|Subtract the value of one `num` object from another|`num1 -= num2` or `num1 -= 3`|
+|`==`|Compare two `num` objects|`if (num1 == num2)` or `if (num1 == 2)`|
 #### Methods
 No methods exist for `num` objects, but a `length` method is coming soon.
 
