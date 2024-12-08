@@ -21,7 +21,10 @@ See [data types](https://github.com/aarikpokras/CxL/wiki/Data#data-types).
 |`-`|Subtract two `num` objects|`num1 - num2` or `num1 - 8`|
 |`+=`|Add the value of one `num` object onto another|`num1 += num2` or `num1 += 4`|
 |`-=`|Subtract the value of one `num` object from another|`num1 -= num2` or `num1 -= 3`|
+|`>`|Test whether the value of one `num` is greater than another|`if (num1 > num2)`|
+|`<`|Test whether the value of one `num` is less than another|`if (num1 > num2)`|
 |`==`|Compare two `num` objects|`if (num1 == num2)` or `if (num1 == 2)`|
+
 #### Methods
 No methods exist for `num` objects, but a `length` method is coming soon.
 
