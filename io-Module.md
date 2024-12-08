@@ -1,2 +1,15 @@
 ## Data types
 See [data types](https://github.com/aarikpokras/CxL/wiki/Data#data-types).
+
+## Operators
+### `str`
+|Operator|Purpose|Usage|
+|--|--|--|
+|`+`|Concatenate two `str` objects|`str1 + str2` or `str1 + "other string"`|
+|`==`|Compare two `str` objects|`if (str1 == str2)` or `if (str1 == "some other stuff")`|
+
+### `num`
+|Operator|Purpose|Usage|
+|--|--|--|
+|`+`|Add two `num` objects|`num1 + num2` or `num1 + num(4)`|
+|`==`|Compare two `num` objects|`if (num1 == num2)` or `if (num1 == num(2))`|
