@@ -36,7 +36,7 @@ See [data types](https://github.com/aarikpokras/CxL/wiki/Data#data-types).
 |`!=`|Test if two `num` objects aren't the same|`if (num1 != num2)` or `if (num1 != 2)`|
 
 #### Methods
-No methods exist for `num` objects, but a `length` method is coming soon.
+No methods exist for `num` objects.
 
 ### `strarr`
 #### Operators
