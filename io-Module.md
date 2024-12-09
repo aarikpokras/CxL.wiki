@@ -19,8 +19,12 @@ See [data types](https://github.com/aarikpokras/CxL/wiki/Data#data-types).
 |--|--|--|
 |`+`|Add two `num` objects|`num1 + num2` or `num1 + 4`|
 |`-`|Subtract two `num` objects|`num1 - num2` or `num1 - 8`|
+|`*`|Multiply two `num` objects|`num1 * num2` or `num1 * 5`|
+|`/`|Divide two `num` objects|`num1 * num2` or `num1 * 9`|
 |`+=`|Add the value of one `num` object onto another|`num1 += num2` or `num1 += 4`|
 |`-=`|Subtract the value of one `num` object from another|`num1 -= num2` or `num1 -= 3`|
+|`*=`|Multiply the value of one `num` object by another|`num1 *= num2` or `num1 *= 2.5`|
+|`/=`|Divide the value of one `num` object by another|`num1 /= num2` or `num1 /= 3`|
 |`>`|Test whether the value of one `num` is greater than another|`if (num1 > num2)`|
 |`<`|Test whether the value of one `num` is less than another|`if (num1 < num2)`|
 |`>=`|Test whether the value of one `num` is greater than or equal to another|`if (num1 >= num2)`|
