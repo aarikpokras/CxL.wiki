@@ -32,6 +32,7 @@ See [data types](https://github.com/aarikpokras/CxL/wiki/Data#data-types).
 |`>=`|Test whether the value of one `num` is greater than or equal to another|`if (num1 >= num2)`|
 |`<=`|Test whether the value of one `num` is less than or equal to another|`if (num1 <= num2)`|
 |`==`|Compare two `num` objects|`if (num1 == num2)` or `if (num1 == 2)`|
+|`!=`|Test if two `num` objects aren't the same|`if (num1 != num2)` or `if (num1 != 2)`|
 
 #### Methods
 No methods exist for `num` objects, but a `length` method is coming soon.
