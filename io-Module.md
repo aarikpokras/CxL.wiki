@@ -22,7 +22,9 @@ See [data types](https://github.com/aarikpokras/CxL/wiki/Data#data-types).
 |`+=`|Add the value of one `num` object onto another|`num1 += num2` or `num1 += 4`|
 |`-=`|Subtract the value of one `num` object from another|`num1 -= num2` or `num1 -= 3`|
 |`>`|Test whether the value of one `num` is greater than another|`if (num1 > num2)`|
-|`<`|Test whether the value of one `num` is less than another|`if (num1 > num2)`|
+|`<`|Test whether the value of one `num` is less than another|`if (num1 < num2)`|
+|`>=`|Test whether the value of one `num` is greater than or equal to another|`if (num1 >= num2)`|
+|`<=`|Test whether the value of one `num` is less than or equal to another|`if (num1 <= num2)`|
 |`==`|Compare two `num` objects|`if (num1 == num2)` or `if (num1 == 2)`|
 
 #### Methods
