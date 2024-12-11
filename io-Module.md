@@ -6,7 +6,7 @@
 > use@io
 > 
 > start
->   prints("Hi!\n");
+>   prints("Welcome to CxL!\n");
 >   exitwith 0;
 > end
 > ```
