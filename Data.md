@@ -1,5 +1,7 @@
 ## Data types
 
+See [data types](https://github.com/aarikpokras/CxL/wiki/io-Module#data-types)
+
 |Type|Description|Equivalent in C++|
 |--|--|--|
 |`str`|A string of characters|`char` arrays or `std::string`|
