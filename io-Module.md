@@ -1,5 +1,16 @@
 ## Data types
 
+> [!Important]
+> All files must include the `io` module and have the `start` and `end` keywords. Here's an example:
+> ```cpp
+> use@io
+> 
+> start
+>   prints("Hi!\n");
+>   exitwith 0;
+> end
+> ```
+
 ### `str`
 #### Operators
 |Operator|Purpose|Usage|
