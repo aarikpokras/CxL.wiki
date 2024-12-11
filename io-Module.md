@@ -63,6 +63,12 @@ For use with `str`s.
 void prints(str s)
 ```
 
+### `read`
+Reads a line of input and returns a `str`.
+```cpp
+str read()
+```
+
 ### `chomp`
 Removes the last character of the passed `str` object.
 ```cpp
