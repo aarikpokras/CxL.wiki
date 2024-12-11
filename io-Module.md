@@ -1,5 +1,4 @@
 ## Data types
-See [data types](https://github.com/aarikpokras/CxL/wiki/io-Module).
 
 ### `str`
 #### Operators
