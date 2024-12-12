@@ -25,11 +25,14 @@ Making a function requires a return type and a list of parameters. Here's a basi
 ```cpp
 use@io
 
+str ask_name() begin
+  prints("Name: ");
+  str name = read();
+  exitwith name;
+end
+
 start
-  str ask_name() begin
-    prints("Name: ");
-    str name = read();
-    exitwith name;
-  end
+  str x = ask_name();
+  prints("Hello, " + x + "!\n");
 end
 ```
