@@ -3,7 +3,7 @@ Arguments are in the `argv` array and the amount of arguments are in the `argc` 
 ```cpp
 prints(argv[1]);
 ```
-To print all of them:
+To print all of them, you can use the `argit` macro:
 ```cpp
 argit begin
   prints(argv[i]);
