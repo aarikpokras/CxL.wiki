@@ -5,6 +5,9 @@ CxL adds on to the existing features of C++, making it more beginner-friendly an
 > [!Important]
 > Functions cannot be declared in the main function (in between `start` and `end`).
 
+> [!Important]
+> The `io` module must be imported to use CxL.
+
 ## Including modules
 To include a model, use the `use@` preprocessor directive. It can be used as follows:
 
