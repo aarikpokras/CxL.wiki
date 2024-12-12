@@ -19,3 +19,17 @@ prints("Name: ");
 str name = read();
 prints("Hello, " + name + "!");
 ```
+
+## Making functions
+Making a function requires a return type and a list of parameters. Here's a basic file with a function that asks for a name and then returns it:
+```
+use@io
+
+start
+  str ask_name() begin
+    prints("Name: ");
+    str name = read();
+    exitwith name;
+  end
+end
+```
