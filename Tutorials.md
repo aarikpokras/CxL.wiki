@@ -34,5 +34,6 @@ end
 start
   str x = ask_name();
   prints("Hello, " + x + "!\n");
+  exitwith 0;
 end
 ```
