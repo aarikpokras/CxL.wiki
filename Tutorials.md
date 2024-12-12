@@ -5,9 +5,10 @@ prints(argv[1]);
 ```
 To print all of them:
 ```cpp
-for (int i = 0; i < argc; i++) {
-  prints(argv[i] + "\n");
-}
+argit begin
+  prints(argv[i]);
+  print("\n");
+end
 ```
 C's `int` must be used here because the `argv` array only has the subscript operator overloaded for `int`.
 
