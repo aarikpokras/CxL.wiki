@@ -36,3 +36,16 @@ start
   exitwith 0;
 end
 ```
+
+`use@io` - Import the `io` module\
+`str ask_name() begin` - Start a function with the return type `str` called `ask_name`\
+`prints("Name: ")` - Print "Name: " to the console as the prompt\
+`str name = read()` - Read user input\
+`exitwith name` - Return the user's name from the function\
+`end` - End the function
+
+`start` - Start the main program\
+`str x = ask_name()` - Make a `str` called `x` that calls `ask_name`\
+`prints("Hello, " + x + "!\n")` - Greet the user with their name, stored in `x`\
+`exitwith 0` - Tell the computer that the program ran successfully\
+`end` - End the main program
