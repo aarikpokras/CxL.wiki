@@ -10,7 +10,6 @@ argit begin
   print("\n");
 end
 ```
-C's `int` must be used here because the `argv` array only has the subscript operator overloaded for `int`.
 
 ## Basic I/O program
 To read input, use the `read()` function.
