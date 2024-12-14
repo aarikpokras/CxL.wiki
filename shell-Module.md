@@ -9,4 +9,4 @@ Move or rename a file. A non-zero value of this function indicates a failure. It
 ```cpp
 int move_file(const char* origin, const char* destination)
 ```
-You may be wondering why this is not in the fs module. So do I.
+You may be wondering why this is not in the `fs` module. This is because things in the `fs` module use file streams, whereas things in the shell module use the shell.
