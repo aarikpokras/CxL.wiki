@@ -26,7 +26,17 @@ Finally, end the program:
 end
 ```
 
-Save the file as `hello.cxl` and exit.\
+Save the file as `hello.cxl` and exit.
+
+#### For Linux, macOS, and UNIX systems:
+
+Finally, compile it by using `cxlc`:
+```
+cxlc hello.cxl
+```
+
+#### For Windows:
+
 Finally, compile it by using `cxlc.py`:
 ```
 python3 cxlc.py hello.cxl
