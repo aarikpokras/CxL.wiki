@@ -26,6 +26,16 @@ Finally, end the program:
 end
 ```
 
+Save the file as `hello.cxl` and exit.\
+Finally, compile it by using `cxlc.py`:
+```
+python3 cxlc.py hello.cxl
+```
+
+Then run `./hello`.
+
+Congrats! You just made your first CxL program!
+
 ## Reading command-line arguments
 Arguments are in the `argv` array and the amount of arguments are in the `argc` int. To select one argument, you can use the subscript operator:
 ```cpp
