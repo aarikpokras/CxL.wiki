@@ -1,6 +1,5 @@
 ## Your first CxL program
-Here's a quick crash course.
-
+Here's a quick crash course:
 * Every file must include the `io` library bu putting `use@io` at the very beginning of the file.
 * Each data type has its own restrictions, described in [io Module functions](https://github.com/aarikpokras/CxL/wiki/io-Module#functions).
 * The main program is started with `start` and ended with `end`.
