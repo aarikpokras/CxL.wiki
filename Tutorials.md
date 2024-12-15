@@ -1,3 +1,9 @@
+## Your first CxL program
+Here's a quick crash course.
+
+* Every file must include the `io` library bu putting `use@io` at the very beginning of the file.
+* Each data type has its own restrictions, described in [io Module functions](https://github.com/aarikpokras/CxL/wiki/io-Module#functions)
+
 ## Reading command-line arguments
 Arguments are in the `argv` array and the amount of arguments are in the `argc` int. To select one argument, you can use the subscript operator:
 ```cpp
