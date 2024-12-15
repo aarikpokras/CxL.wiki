@@ -2,7 +2,30 @@
 Here's a quick crash course.
 
 * Every file must include the `io` library bu putting `use@io` at the very beginning of the file.
-* Each data type has its own restrictions, described in [io Module functions](https://github.com/aarikpokras/CxL/wiki/io-Module#functions)
+* Each data type has its own restrictions, described in [io Module functions](https://github.com/aarikpokras/CxL/wiki/io-Module#functions).
+* The main program is started with `start` and ended with `end`.
+
+### Hello world program
+First, start the program off with the `use` directive and the `start` macro.
+```cpp
+use@io
+
+start
+```
+
+In between the `start` and `end` macros, you can print things.
+
+```cpp
+  prints("Hello, world!\n");
+```
+
+The `prints` function prints strings of characters. The `\n` creates a new line after "Hello, world!"
+
+Finally, end the program:
+
+```cpp
+end
+```
 
 ## Reading command-line arguments
 Arguments are in the `argv` array and the amount of arguments are in the `argc` int. To select one argument, you can use the subscript operator:
