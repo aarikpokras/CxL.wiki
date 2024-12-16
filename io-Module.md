@@ -85,3 +85,21 @@ Removes the last character of the passed `str` object.
 ```cpp
 str chomp(str what)
 ```
+
+### `loop`
+Performs the passed function `times` times. Function must have a `void` return type and accept no arguments.
+```cpp
+void loop(void (*what)(void), num<int> times)
+```
+Here's an example:
+```cpp
+use@io
+
+void say_hello() begin
+  prints("Hello from a loop!\n");
+end
+
+start
+  loop(say_hello, 4);
+end
+```
