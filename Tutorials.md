@@ -77,6 +77,8 @@ start
 end
 ```
 
+Notice how the function passed to `loop` has a `void` return type and accepts no arguments.
+
 ## Reading command-line arguments
 Arguments are in the `argv` array and the amount of arguments are in the `argc` int. To select one argument, you can use the subscript operator:
 ```cpp
