@@ -46,6 +46,37 @@ Then run `./hello`.
 
 Congrats! You just made your first CxL program!
 
+## Loops
+Sure, to print "hello" five times, you can write
+```cpp
+use@io
+
+start
+  prints("Hello!\n");
+  prints("Hello!\n");
+  prints("Hello!\n");
+  prints("Hello!\n");
+  prints("Hello!\n");
+end
+```
+
+But this is long and boring. To solve this, you can use loops.
+
+Loops in CxL are a bit different from in different languages. If you've ever used JavaScript, CxL's loop syntax is similar to JavaScript's `setTimeout` function and other similar functions.
+
+Here's a loop to print "Hello" five times. Use the `void` return type because it returns nothing:
+```cpp
+use@io
+
+void loop_function() {
+  print("Hello!\n");
+}
+
+start
+  loop(loop_function, 5);
+end
+```
+
 ## Reading command-line arguments
 Arguments are in the `argv` array and the amount of arguments are in the `argc` int. To select one argument, you can use the subscript operator:
 ```cpp
