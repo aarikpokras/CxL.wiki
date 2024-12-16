@@ -55,7 +55,7 @@ No methods exist for `num` objects.
 |Method|Purpose|Usage|
 |--|--|--|
 |`join(std::string delim)`|Make the `strarr` into a string so that it can be used by `print()`. `delim` is what goes in between the joined elements of the array.|`arr1.join(" ")`|
-|`items()`|Get the amount of items, in `num` form, of the `strarr`.|`arr1.join(" ")`|
+|`items()`|Get the amount of items, in `num` form, of the `strarr`.|`arr1.items()`|
 
 ## Functions
 ### `print`
