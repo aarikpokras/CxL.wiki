@@ -68,9 +68,9 @@ Here's a loop to print "Hello" five times. Use the `void` return type because it
 ```cpp
 use@io
 
-void loop_function() {
+void loop_function() begin
   print("Hello!\n");
-}
+end
 
 start
   loop(loop_function, 5);
