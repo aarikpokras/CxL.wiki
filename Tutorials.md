@@ -24,8 +24,11 @@ The `prints` function prints strings of characters. The `\n` creates a new line 
 Finally, end the program:
 
 ```cpp
+  exitwith 0;
 end
 ```
+
+`exitwith 0` tells the computer that the program ran the way it should.
 
 Save the file as `hello.cxl` and exit.
 
