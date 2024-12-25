@@ -83,6 +83,8 @@ end
 
 Notice how the function passed to `loop` has a `void` return type and accepts no arguments.
 
+[C/C++ `for` loops](https://www.w3schools.com/c/c_for_loop.php) are also supported.
+
 ## Reading command-line arguments
 Arguments are in the `argv` array and the amount of arguments are in the `argc` int. To select one argument, you can use the subscript operator:
 ```cpp
