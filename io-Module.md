@@ -44,9 +44,23 @@
 |`<=`|Test whether the value of one `num` is less than or equal to another|`if (num1 <= num2)`|
 |`==`|Compare two `num` objects|`if (num1 == num2)` or `if (num1 == 2)`|
 |`!=`|Test if two `num` objects aren't the same|`if (num1 != num2)` or `if (num1 != 2)`|
-
 #### Methods
 No methods exist for `num` objects.
+
+### `any`
+#### Operators
+`any` objects have no operators.
+#### Methods
+`any` objects require special handling.
+|Method|Purpose|Usage|
+|--|--|--|
+|`is_num()`|Checks if the `any` object contains a `num`.|`if (var.is_num())`|
+|`is_str()`|Checks if the `any` object contains a `str`.|`if (var.is_str())`|
+|`num_value()`|Returns the `num` object contained in the `any` object|`num x = var.num_value();`|
+|`str_value()`|Returns the `str` object contained in the `any` object|`str x = var.str_value();`|
+
+> [!IMPORTANT]
+> If the type is not checked with the `is_str` and/or `is_num` handling mentioned above, a runtime error will occur. This is runtime error #21.
 
 ### `strarr`
 #### Operators
