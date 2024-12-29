@@ -3,6 +3,6 @@ CxL will throw runtime errors at runtime. They will return this runtime code fro
 ## Codes
 Here are the codes for the runtime errors:
 |Code|Case|Module|Struct/Function|
-|--|--|
+|--|--|--|--|
 |35|Command injection safeguard|shell|`move_file`|
 |21|Type not checked when accessing `any` value through member functions `num_value` and `str_value`|io|`any::num_value`/`any::str_value`|
