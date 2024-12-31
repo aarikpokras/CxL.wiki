@@ -64,7 +64,9 @@ No methods exist for `num` objects.
 
 ### `strarr`
 #### Operators
-`strarr` objects have no operators and are not meant to be compared.
+|Operator|Purpose|Usage|
+|--|--|--|
+|`[]`|Get an item from a `strarr` object|`prints(arr[0]);`|
 #### Methods
 |Method|Purpose|Usage|
 |--|--|--|
