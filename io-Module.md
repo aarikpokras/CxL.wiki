@@ -19,6 +19,7 @@
 |`+=`|Add one string onto another|`str1 += str2` or `str1 += " other string"`|
 |`==`|Compare two `str` objects|`if (str1 == str2)` or `if (str1 == "some other stuff")`|
 |`!=`|Test if two `str` objects aren't the same|`if (str1 != str2)` or `if (str1 != "other string")`|
+|`[]`|Get a letter of a `str` object|`prints(str1[0]);`|
 #### Methods
 |Method|Purpose|Usage|
 |--|--|--|
